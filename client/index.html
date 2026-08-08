@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>client</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+  <main class="container">
+    <h1>Todo List</h1>
+
+    <form id="todo-form">
+      <input type="text" name="todo" placeholder="Введіть завдання" required>
+      <button type="submit">Add</button>
+    </form>
+    <p id="status"></p>
+    <ul id="todo-list"></ul>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
